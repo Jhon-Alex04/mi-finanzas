@@ -1,0 +1,6 @@
+# Tus datos no deben subirse a GitHub
+cuentas.db
+cuentas.db-wal
+cuentas.db-shm
+*.db
+__pycache__/
